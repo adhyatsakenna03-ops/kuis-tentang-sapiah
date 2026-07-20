@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="style.css">
+
+
+    </head>
+    <body>
+        <div class="container">
+        <h1>tentang diri sapia</h1>
+        <id="question"></id>
+        <h2 id="question">Soal akan muncul di sini</h2>
+    <input type="text" id="answer" placeholder="Tulis jawaban di sini">
+
+        <button onclick="cekJawaban()">Jawab</button>
+
+        <p id="hasil"></p>
+
+        <button id="nextBtn" onclick="soalBerikut()" style="display:none;">
+            Soal Berikutnya
+        </button>
+    </div>
+
+    <div id="selesai" style="display:none;">
+        <h2>Kuis Selesai 🎉</h2>
+        <h3>Skor Kamu:</h3>
+        <h1 id="score"></h1>
+         <script src="script.js"></script>
+</body>
+</html>
